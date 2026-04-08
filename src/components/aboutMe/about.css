@@ -1,0 +1,246 @@
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.about-section {
+  padding-top: 50px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #0c0c0c;
+  font-family: Arial, sans-serif;
+}
+
+.about {
+  align-items: flex-start;
+  display: flex;
+  justify-content: space-between;
+  color: #ccc;
+  padding: 60px;
+  gap: 40px;
+}
+
+.hero-left,
+.hero-right {
+  flex: 1;
+}
+
+.hero-left h1 {
+  font-size: 80px;
+  font-weight: 200;
+  color: #e5e5e5;
+  letter-spacing: 5px;
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #aaa;
+}
+
+.email {
+  margin-top: 120px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.hero-right h2 {
+  font-size: 16px;
+  letter-spacing: 2px;
+  color: #ccc;
+}
+
+.line {
+  width: 100%;
+  height: 1px;
+  background-color: #444;
+  margin: 10px 0 20px;
+}
+
+.hero-right p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  color: #aaa;
+}
+
+.motivation {
+  color: #ccc;
+  padding: 10%;
+}
+
+.motivation-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+
+.motivation-text {
+  flex: 1;
+}
+
+.motivation-text h2 {
+  color: #aaa;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+
+.motivation-text p {
+  line-height: 1.8;
+  margin-bottom: 15px;
+  font-size: 15px;
+  color: #aaa;
+}
+
+.motivation-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.motivation-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: cover;
+  filter: grayscale(100%);
+}
+
+.skills {
+  background-color: #0d0d0d;
+  color: #ccc;
+  padding: 80px 10%;
+  font-family: Arial, sans-serif;
+}
+
+.skills-title {
+  color: #aaa;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.skills-box {
+  flex: 1;
+}
+
+.skills-box h3 {
+  margin-bottom: 20px;
+  color: #bbb;
+  font-weight: 500;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tags span {
+  border: 1px solid #444;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #aaa;
+  transition: 0.3s;
+}
+
+.tags span:hover {
+  border-color: #888;
+  color: #fff;
+}
+
+@media (max-width: 992px) {
+  .about {
+    flex-direction: column;
+    padding: 40px;
+  }
+
+  .hero-left h1 {
+    font-size: 60px;
+  }
+
+  .email {
+    margin-top: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 30px 20px;
+  }
+
+  .hero-left h1 {
+    font-size: 42px;
+    letter-spacing: 2px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .email {
+    margin-top: 40px;
+    font-size: 13px;
+  }
+
+  .hero-right h2 {
+    font-size: 14px;
+  }
+
+  .hero-right p {
+    font-size: 13px;
+  }
+
+  .motivation-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .line {
+    width: 50%;
+    margin: 10px auto 30px;
+  }
+
+  .skills-container {
+    flex-direction: column;
+  }
+
+  .skills {
+    padding: 60px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about {
+    padding: 20px 15px;
+  }
+
+  .hero-left h1 {
+    font-size: 32px;
+  }
+
+  .email {
+    margin-top: 30px;
+  }
+
+  .skills-title {
+    font-size: 18px;
+  }
+
+  .skills-box h3 {
+    font-size: 16px;
+  }
+
+  .tags span {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+}

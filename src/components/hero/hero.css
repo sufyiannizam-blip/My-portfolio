@@ -1,0 +1,154 @@
+
+.hero {
+  min-height: 70vh;
+  width: 100%;
+  max-width: 1400px;
+  background: linear-gradient(135deg, #000000, #ff4d00);
+  color: white;
+  display: flex;
+  border-radius: 20px;
+  margin: 10px auto;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 40px 20px;
+}
+
+.hero-container {
+  display: flex;
+  gap: 100px;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.hero-left {
+  max-width: 500px;
+  flex: 1;
+}
+
+.tag {
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+.hero-left h1 {
+  font-size: 60px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.desc {
+  font-size: 16px;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+.btn.light {
+  background: white;
+  color: black;
+}
+
+.btn.dark {
+  background: black;
+  color: white;
+  border: 1px solid white;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-right img {
+  width: 400px;
+  max-width: 100%;
+}
+
+.scroll {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-size: 14px;
+  color: #eee;
+}
+
+@media (max-width: 992px) {
+  .hero-container {
+    gap: 50px;
+  }
+
+  .hero-left h1 {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .hero-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .hero-left h1 {
+    font-size: 38px;
+  }
+
+  .desc {
+    font-size: 14px;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .hero-right img {
+    width: 260px;
+  }
+
+  .scroll {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-left h1 {
+    font-size: 30px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-right img {
+    width: 220px;
+  }
+}

@@ -1,0 +1,59 @@
+.work {
+  width: 100%;
+
+  background: #111;
+  color: white;
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.title {
+  font-size: 50px;
+  margin-bottom: 40px;
+}
+
+.title span {
+  font-size: 20px;
+  color: #aaa;
+}
+
+/* GRID */
+.work-grid {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+  flex: 1;
+  min-width: 300px;
+  cursor: pointer;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* TEXT */
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* HOVER EFFECT */
+.card:hover img {
+  transform: scale(1.03);
+  transition: 0.3s;
+}
